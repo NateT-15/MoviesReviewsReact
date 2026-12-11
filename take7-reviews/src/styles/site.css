@@ -1,0 +1,50 @@
+body {
+    background-color: #121212;
+    color: white;
+}
+
+.site-header {
+    background-color: #1b1028;
+    border-bottom: 3px solid #7c3aed;
+}
+
+.site-footer {
+    background-color: #1b1028;
+    border-top: 3px solid #7c3aed;
+}
+
+.movie-card {
+    background-color: #1e1e1e;
+    border: 1px solid #7c3aed;
+    color: white;
+
+    transition: transform 0.2s ease;
+}
+
+.movie-card:hover {
+    transform: scale(1.03);
+}
+
+.movie-poster {
+    height: 450px;
+    object-fit: cover;
+}
+
+.movie-link {
+    color: white;
+    text-decoration: none;
+}
+
+.movie-link:hover {
+    color: #b794f4;
+}
+
+.score {
+    color: #b794f4;
+    font-weight: bold;
+}
+
+.header-logo {
+    height: 70px;
+    width: auto;
+}
